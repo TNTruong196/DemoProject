@@ -1,0 +1,405 @@
+[
+  {
+    "id": 1,
+    "name": "Ben Thanh Market",
+    "name_vi": "Chợ Bến Thành",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7725,
+    "lng": 106.6980,
+    "category": "Souvenirs",
+    "tags": ["affordable", "authentic", "traditional", "local-specialty", "bargain"],
+    "price_range": [30000, 500000],
+    "rating": 4.2,
+    "review_count": 1250,
+    "description": "Iconic market in the heart of HCMC offering souvenirs, local crafts, clothing, and street food. A must-visit for every tourist.",
+    "opening_hours": "06:00 - 18:00",
+    "reviews": [
+      {"user": "TravelLover92", "text": "Amazing variety of souvenirs! Prices are negotiable. Got beautiful lacquerware at half the initial price.", "rating": 5},
+      {"user": "BackpackerJohn", "text": "Very crowded but worth visiting. Great place to buy gifts for friends back home.", "rating": 4},
+      {"user": "SarahK", "text": "Vendors can be a bit aggressive with bargaining. Quality varies, so inspect items carefully.", "rating": 3},
+      {"user": "VietnamExplorer", "text": "Love the atmosphere! Found unique handmade items you can't find elsewhere.", "rating": 5},
+      {"user": "TouristMike", "text": "Good for souvenirs but overpriced compared to other markets. Still a great experience.", "rating": 3}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Saigon Square",
+    "name_vi": "Saigon Square",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7735,
+    "lng": 106.7005,
+    "category": "Fashion & Clothing",
+    "tags": ["affordable", "modern", "bargain", "gift"],
+    "price_range": [50000, 800000],
+    "rating": 4.0,
+    "review_count": 890,
+    "description": "Popular indoor shopping center known for affordable fashion, bags, shoes, and accessories. Great for bargain hunters.",
+    "opening_hours": "09:00 - 21:00",
+    "reviews": [
+      {"user": "FashionistaTina", "text": "Great deals on bags and clothes! Quality is decent for the price.", "rating": 4},
+      {"user": "BudgetTraveler", "text": "Best place to shop on a budget. Got amazing knockoff bags at great prices.", "rating": 4},
+      {"user": "ShopperQueen", "text": "Organized and air-conditioned. Much more comfortable than outdoor markets.", "rating": 5},
+      {"user": "MarkT", "text": "Good variety but you need to bargain hard. Start at 50% of asking price.", "rating": 3}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dong Khoi Street Shops",
+    "name_vi": "Cửa hàng Đường Đồng Khởi",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7760,
+    "lng": 106.7040,
+    "category": "Art & Paintings",
+    "tags": ["premium", "unique", "authentic", "handmade", "gift"],
+    "price_range": [200000, 5000000],
+    "rating": 4.5,
+    "review_count": 420,
+    "description": "Upscale street with art galleries, silk shops, and high-quality Vietnamese crafts. Perfect for premium souvenirs.",
+    "opening_hours": "09:00 - 22:00",
+    "reviews": [
+      {"user": "ArtCollector", "text": "Stunning Vietnamese art at reasonable prices. The lacquer paintings are museum quality.", "rating": 5},
+      {"user": "LuxuryTraveler", "text": "Beautiful silk products and handcrafted items. Worth every dong spent.", "rating": 5},
+      {"user": "CulturalExplorer", "text": "The art galleries here showcase incredible talent. Bought beautiful pieces for my home.", "rating": 4}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "An Dong Market",
+    "name_vi": "Chợ An Đông",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7558,
+    "lng": 106.6572,
+    "category": "Fashion & Clothing",
+    "tags": ["affordable", "bargain", "traditional", "local-specialty"],
+    "price_range": [20000, 300000],
+    "rating": 3.8,
+    "review_count": 650,
+    "description": "Large wholesale market popular among locals with clothing, fabrics, and household items at wholesale prices.",
+    "opening_hours": "06:00 - 18:00",
+    "reviews": [
+      {"user": "LocalGuide", "text": "Best prices in the city for bulk buying. Great for clothing and fabrics.", "rating": 4},
+      {"user": "BargainHunter", "text": "Cheaper than Ben Thanh but less tourist-friendly. Bring a local friend!", "rating": 4},
+      {"user": "TravelBlogger", "text": "Authentic local market experience. Prices are much lower than tourist areas.", "rating": 3}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Takashimaya HCMC",
+    "name_vi": "Takashimaya Saigon Centre",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7738,
+    "lng": 106.7010,
+    "category": "Fashion & Clothing",
+    "tags": ["premium", "luxury", "modern", "gift"],
+    "price_range": [500000, 10000000],
+    "rating": 4.6,
+    "review_count": 980,
+    "description": "Premium department store offering international and Vietnamese designer brands, luxury goods, and gourmet food.",
+    "opening_hours": "09:30 - 21:30",
+    "reviews": [
+      {"user": "LuxuryLover", "text": "World-class shopping experience in Vietnam. Clean, organized, and premium brands.", "rating": 5},
+      {"user": "ShopperElite", "text": "Excellent quality products but expensive. Great for luxury gift shopping.", "rating": 4},
+      {"user": "FashionPro", "text": "Love the Vietnamese designer section. Unique finds you can't get anywhere else.", "rating": 5}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dong Xuan Market",
+    "name_vi": "Chợ Đồng Xuân",
+    "city": "Hanoi",
+    "lat": 21.0380,
+    "lng": 105.8500,
+    "category": "Souvenirs",
+    "tags": ["affordable", "authentic", "traditional", "local-specialty", "bargain"],
+    "price_range": [20000, 400000],
+    "rating": 4.1,
+    "review_count": 1100,
+    "description": "Hanoi's largest covered market selling everything from souvenirs to clothing, food, and household goods.",
+    "opening_hours": "06:00 - 18:00",
+    "reviews": [
+      {"user": "HanoiVisitor", "text": "Huge market with tons of options! Great for buying silk scarves and Vietnamese crafts.", "rating": 4},
+      {"user": "CraftLover", "text": "Found beautiful hand-embroidered items at great prices. The vendors are friendly.", "rating": 5},
+      {"user": "TouristAnna", "text": "A bit overwhelming but a true Hanoi experience. Negotiate for better prices.", "rating": 4}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Hoi An Silk Village",
+    "name_vi": "Làng Lụa Hội An",
+    "city": "Hoi An",
+    "lat": 15.8794,
+    "lng": 108.3260,
+    "category": "Local Handicrafts",
+    "tags": ["authentic", "handmade", "traditional", "unique", "eco-friendly"],
+    "price_range": [100000, 2000000],
+    "rating": 4.7,
+    "review_count": 780,
+    "description": "Traditional silk weaving village where you can watch artisans at work and buy authentic silk products.",
+    "opening_hours": "08:00 - 17:30",
+    "reviews": [
+      {"user": "SilkLover", "text": "Watching silk being made by hand is mesmerizing. The quality is outstanding!", "rating": 5},
+      {"user": "HoiAnFan", "text": "Beautiful silk scarves and ao dai. Custom tailoring available within 24 hours.", "rating": 5},
+      {"user": "EcoTraveler", "text": "Love the sustainable practices. Supporting local artisans feels great.", "rating": 4}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Hoi An Central Market",
+    "name_vi": "Chợ Hội An",
+    "city": "Hoi An",
+    "lat": 15.8775,
+    "lng": 108.3345,
+    "category": "Food & Snacks",
+    "tags": ["affordable", "authentic", "local-specialty", "traditional"],
+    "price_range": [10000, 200000],
+    "rating": 4.4,
+    "review_count": 920,
+    "description": "Vibrant market by the river selling fresh produce, local snacks, spices, and handmade lanterns.",
+    "opening_hours": "05:00 - 19:00",
+    "reviews": [
+      {"user": "FoodieTravel", "text": "Incredible local snacks and fresh fruits. The Cao Lau noodles are divine!", "rating": 5},
+      {"user": "SnackHunter", "text": "Best place to buy Vietnamese coffee, spices, and dried fruits as gifts.", "rating": 4},
+      {"user": "MarketLover", "text": "The lantern section is beautiful! Got custom lanterns at great prices.", "rating": 5}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Han Market Da Nang",
+    "name_vi": "Chợ Hàn",
+    "city": "Da Nang",
+    "lat": 16.0680,
+    "lng": 108.2240,
+    "category": "Souvenirs",
+    "tags": ["affordable", "authentic", "local-specialty", "gift"],
+    "price_range": [20000, 500000],
+    "rating": 4.0,
+    "review_count": 750,
+    "description": "Central market in Da Nang known for seafood products, souvenirs, and local specialties.",
+    "opening_hours": "06:00 - 18:00",
+    "reviews": [
+      {"user": "BeachGoer", "text": "Great variety of dried seafood and local products. Perfect for gifts!", "rating": 4},
+      {"user": "DaNangLover", "text": "Not as touristy as other markets. Authentic experience with fair prices.", "rating": 4},
+      {"user": "GiftShopper", "text": "Found beautiful marble sculptures unique to Da Nang. Great quality.", "rating": 5}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Night Market Dalat",
+    "name_vi": "Chợ Đêm Đà Lạt",
+    "city": "Da Lat",
+    "lat": 11.9433,
+    "lng": 108.4513,
+    "category": "Food & Snacks",
+    "tags": ["affordable", "authentic", "local-specialty", "unique"],
+    "price_range": [15000, 300000],
+    "rating": 4.3,
+    "review_count": 1050,
+    "description": "Famous night market offering strawberry products, artichoke tea, wine, dried flowers, and warm clothing.",
+    "opening_hours": "18:00 - 23:00",
+    "reviews": [
+      {"user": "NightOwl", "text": "Amazing atmosphere! The strawberry jam and dried fruits are perfect souvenirs.", "rating": 5},
+      {"user": "DaLatDreamer", "text": "Love the local wine and artichoke tea. Unique products you can only find here.", "rating": 4},
+      {"user": "WinterLover", "text": "Great warm knitted items! Perfect for the cool Da Lat weather.", "rating": 4}
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Sapa Love Market",
+    "name_vi": "Chợ Tình Sapa",
+    "city": "Sa Pa",
+    "lat": 22.3380,
+    "lng": 103.8440,
+    "category": "Local Handicrafts",
+    "tags": ["authentic", "handmade", "traditional", "unique", "eco-friendly"],
+    "price_range": [30000, 500000],
+    "rating": 4.5,
+    "review_count": 680,
+    "description": "Colorful market where ethnic minorities sell handwoven textiles, silver jewelry, and traditional crafts.",
+    "opening_hours": "06:00 - 17:00",
+    "reviews": [
+      {"user": "EthnicArtFan", "text": "The handwoven textiles are incredible works of art. Each piece tells a story.", "rating": 5},
+      {"user": "MountainTrekker", "text": "Support local H'mong and Dao communities by buying their beautiful crafts.", "rating": 5},
+      {"user": "CulturalTourist", "text": "Unique silver jewelry with traditional designs. Bought several pieces.", "rating": 4}
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Vincom Center Landmark 81",
+    "name_vi": "Vincom Center Landmark 81",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7952,
+    "lng": 106.7219,
+    "category": "Electronics",
+    "tags": ["premium", "modern", "luxury"],
+    "price_range": [500000, 20000000],
+    "rating": 4.4,
+    "review_count": 1320,
+    "description": "Modern shopping mall in Vietnam's tallest building with international brands, electronics, and dining.",
+    "opening_hours": "09:30 - 22:00",
+    "reviews": [
+      {"user": "TechBuyer", "text": "Great electronics section with latest gadgets. Authorized retailers ensure quality.", "rating": 4},
+      {"user": "MallLover", "text": "Beautiful mall with amazing views from the observation deck. Premium shopping experience.", "rating": 5},
+      {"user": "ModernTraveler", "text": "Perfect for when you want modern comforts. Clean, cool, and well-organized.", "rating": 4}
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Nha Trang Dam Market",
+    "name_vi": "Chợ Đầm Nha Trang",
+    "city": "Nha Trang",
+    "lat": 12.2470,
+    "lng": 109.1920,
+    "category": "Food & Snacks",
+    "tags": ["affordable", "authentic", "local-specialty", "bargain"],
+    "price_range": [15000, 400000],
+    "rating": 3.9,
+    "review_count": 590,
+    "description": "Iconic circular market with fresh seafood, dried fish, bird's nest products, and Vietnamese coffee.",
+    "opening_hours": "05:00 - 18:00",
+    "reviews": [
+      {"user": "SeafoodFan", "text": "Best dried seafood in Vietnam! The bird's nest products are high quality.", "rating": 4},
+      {"user": "CoffeeLover", "text": "Got amazing Vietnamese coffee beans at half the tourist shop price.", "rating": 4},
+      {"user": "BeachTourist", "text": "Worth visiting for the local experience. Bring cash and bargain.", "rating": 3}
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Phú Quốc Pearl Farm",
+    "name_vi": "Cơ sở Ngọc trai Phú Quốc",
+    "city": "Phu Quoc",
+    "lat": 10.3200,
+    "lng": 104.0100,
+    "category": "Jewelry & Accessories",
+    "tags": ["premium", "authentic", "unique", "luxury", "gift"],
+    "price_range": [200000, 15000000],
+    "rating": 4.6,
+    "review_count": 450,
+    "description": "Authentic pearl farm offering high-quality cultured pearls, pearl jewelry, and educational tours.",
+    "opening_hours": "08:00 - 17:00",
+    "reviews": [
+      {"user": "PearlLover", "text": "Stunning pearls at factory prices! The tour showing pearl cultivation is fascinating.", "rating": 5},
+      {"user": "JewelryFan", "text": "Bought beautiful pearl earrings for my wife. Authentic and well-priced.", "rating": 5},
+      {"user": "IslandTripper", "text": "A must-visit in Phu Quoc. Educational and great shopping combined.", "rating": 4}
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Hue Dong Ba Market",
+    "name_vi": "Chợ Đông Ba",
+    "city": "Hue",
+    "lat": 16.4670,
+    "lng": 107.5970,
+    "category": "Traditional Medicine",
+    "tags": ["authentic", "traditional", "local-specialty", "affordable"],
+    "price_range": [20000, 500000],
+    "rating": 4.1,
+    "review_count": 580,
+    "description": "Historic market selling conical hats (Non Bai Tho), Hue royal court candies, traditional medicine, and specialties.",
+    "opening_hours": "05:00 - 19:00",
+    "reviews": [
+      {"user": "HueLover", "text": "The Hue-style conical hats are beautiful! Also great for royal court candies.", "rating": 4},
+      {"user": "HistoryBuff", "text": "Traditional products with centuries of history. The herbal medicine section is fascinating.", "rating": 5},
+      {"user": "SouvenirHunter", "text": "Great prices and authentic Hue specialties. Don't miss the sesame candy!", "rating": 4}
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Can Tho Floating Market",
+    "name_vi": "Chợ nổi Cái Răng",
+    "city": "Can Tho",
+    "lat": 10.0180,
+    "lng": 105.7570,
+    "category": "Food & Snacks",
+    "tags": ["authentic", "unique", "traditional", "local-specialty", "eco-friendly"],
+    "price_range": [10000, 200000],
+    "rating": 4.8,
+    "review_count": 1400,
+    "description": "Famous floating market on the Mekong Delta. Buy tropical fruits, local snacks, and experience river commerce.",
+    "opening_hours": "05:00 - 12:00",
+    "reviews": [
+      {"user": "MekongExplorer", "text": "Absolutely magical experience! Buying fruits directly from boats is unforgettable.", "rating": 5},
+      {"user": "PhotoLover", "text": "Best photos of my entire Vietnam trip. The sunrise over the market is stunning.", "rating": 5},
+      {"user": "FruitFan", "text": "Freshest tropical fruits you'll ever taste. Prices are incredibly cheap.", "rating": 5}
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Saigon Lacquerware Workshop",
+    "name_vi": "Xưởng Sơn mài Sài Gòn",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7810,
+    "lng": 106.6950,
+    "category": "Local Handicrafts",
+    "tags": ["handmade", "authentic", "traditional", "unique", "premium", "gift"],
+    "price_range": [150000, 3000000],
+    "rating": 4.5,
+    "review_count": 340,
+    "description": "Traditional lacquerware workshop where visitors can watch artisans create and purchase directly from makers.",
+    "opening_hours": "08:00 - 17:00",
+    "reviews": [
+      {"user": "ArtLover", "text": "Watching the 20-layer lacquer process is incredible. Each piece takes months to complete.", "rating": 5},
+      {"user": "UniqueGifts", "text": "Perfect place for unique, high-quality Vietnamese gifts. Reasonable prices for handmade art.", "rating": 5},
+      {"user": "CraftAdmirer", "text": "The artisans are true masters. Beautiful pieces that you'll treasure forever.", "rating": 4}
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Hanoi Old Quarter",
+    "name_vi": "Phố Cổ Hà Nội",
+    "city": "Hanoi",
+    "lat": 21.0340,
+    "lng": 105.8510,
+    "category": "Souvenirs",
+    "tags": ["affordable", "authentic", "traditional", "unique", "local-specialty"],
+    "price_range": [20000, 1000000],
+    "rating": 4.6,
+    "review_count": 2100,
+    "description": "Historic 36 streets with specialized shops. Each street sells a different product - silk, silver, paper, etc.",
+    "opening_hours": "08:00 - 22:00",
+    "reviews": [
+      {"user": "HistoryLover", "text": "Each street specializes in one craft. Hang Gai for silk, Hang Bac for silver. Fascinating!", "rating": 5},
+      {"user": "NightMarketFan", "text": "The weekend night market is incredible! Great shopping with street food.", "rating": 5},
+      {"user": "SilkShopper", "text": "Best silk shopping in Vietnam. Many shops offer custom tailoring.", "rating": 4}
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Bat Trang Ceramic Village",
+    "name_vi": "Làng Gốm Bát Tràng",
+    "city": "Hanoi",
+    "lat": 21.0000,
+    "lng": 105.9100,
+    "category": "Local Handicrafts",
+    "tags": ["authentic", "handmade", "traditional", "unique", "eco-friendly", "gift"],
+    "price_range": [30000, 1500000],
+    "rating": 4.4,
+    "review_count": 860,
+    "description": "700-year-old ceramic village near Hanoi. Watch pottery being made and buy unique ceramic products.",
+    "opening_hours": "07:00 - 17:00",
+    "reviews": [
+      {"user": "CeramicFan", "text": "Amazing to see traditional pottery techniques. Bought beautiful blue and white ceramics.", "rating": 5},
+      {"user": "DIYTraveler", "text": "You can try making your own pottery! Best hands-on experience in Vietnam.", "rating": 5},
+      {"user": "GiftBuyer", "text": "Great prices for handmade ceramics. Perfect for home decoration gifts.", "rating": 4}
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Coffee Shops District 1",
+    "name_vi": "Cà phê Quận 1",
+    "city": "Ho Chi Minh City",
+    "lat": 10.7750,
+    "lng": 106.7000,
+    "category": "Coffee & Tea",
+    "tags": ["authentic", "local-specialty", "gift", "affordable", "premium"],
+    "price_range": [50000, 800000],
+    "rating": 4.3,
+    "review_count": 720,
+    "description": "Specialty coffee shops selling premium Vietnamese beans, weasel coffee, and traditional brewing equipment.",
+    "opening_hours": "07:00 - 22:00",
+    "reviews": [
+      {"user": "CoffeeSnob", "text": "Vietnamese coffee is incredible! Got premium beans and a phin filter as souvenirs.", "rating": 5},
+      {"user": "GiftGiver", "text": "Coffee makes the perfect gift from Vietnam. Great packaging options available.", "rating": 4},
+      {"user": "CafeCulture", "text": "Try egg coffee and coconut coffee while shopping for beans. Unique experience!", "rating": 5}
+    ]
+  }
+]
